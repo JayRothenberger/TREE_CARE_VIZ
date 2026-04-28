@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tree_care"
+version = "0.1.0"
+authors = [
+    { name = "Jay Rothenberger", email = "jay.c.rothenberger@gmail.com" },
+]
+description = "Tree-genus classification, retrieval, and visualization over iNaturalist (TREE CARE grant)."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Unix",
+    "Topic :: Scientific/Engineering :: Machine Learning",
+]
+dependencies = [
+    "torch",
+    "torchvision",
+    "tqdm",
+    "matplotlib",
+    "numpy",
+    "pillow",
+]
+
+[project.optional-dependencies]
+embed = ["transformers>=4.46"]
+train = ["wandb"]
+viz = ["umap-learn", "pynndescent", "scikit-learn", "opencv-python"]
+sam3 = ["sam3"]
+all = [
+    "transformers>=4.46",
+    "wandb",
+    "umap-learn",
+    "pynndescent",
+    "scikit-learn",
+    "opencv-python",
+]
+
+[project.urls]
+Homepage = "https://github.com/JayRothenberger/TREE_CARE_VIZ"
+Issues = "https://github.com/JayRothenberger/TREE_CARE_VIZ/issues"
+
+[tool.setuptools.packages.find]
+where = ["tree_care/src"]

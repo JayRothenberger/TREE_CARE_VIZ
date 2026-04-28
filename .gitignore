@@ -1,0 +1,70 @@
+# Bulk data — never tracked
+*.pkl
+*.pt
+*.zip
+*.png
+*.jpg
+*.jpeg
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Tooling
+wandb/
+.DS_Store
+.vscode/
+.idea/
+
+# Per-genus image directories produced by the SAM3 filtering pipeline
+/Acer/
+/Ailanthus/
+/Carya/
+/Catalpa/
+/Celtis/
+/Cercis/
+/Cornus/
+/Diospyros/
+/Fraxinus/
+/Gleditsia/
+/Gymnocladus/
+/Hibiscus/
+/Juglans/
+/Juniperus/
+/Lagerstroemia/
+/Ligustrum/
+/Liquidambar/
+/Maclura/
+/Magnolia/
+/Malus/
+/Morus/
+/Photinia/
+/Picea/
+/Pinus/
+/Pistacia/
+/Platanus/
+/Populus/
+/Prunus/
+/Pyrus/
+/Quercus/
+/Rhus/
+/Robinia/
+/Salix/
+/Sapindus/
+/Tamarix/
+/Taxodium/
+/Ulmus/
+/Viburnum/
+
+# Pipeline outputs (regenerable)
+/outputs/
+
+# Allow checked-in reference figures
+!/docs/figures/*.png
